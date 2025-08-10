@@ -1,0 +1,19 @@
+.myTodoContainer{
+    text-decoration: line-through;
+    text-decoration-color: red;
+}
+.fontStyle{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: large;
+}
+body{
+    background-color: rgb(35, 35, 55);
+}
+#input{
+    height: 40px;
+    width: 400px;
+    border: 2px solid white;
+}
+.items{
+    width: 400px;
+}
